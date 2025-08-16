@@ -1,0 +1,20 @@
+# models/schema.yml
+
+version: 2
+
+models:
+  - name: stg_covid_us_states
+    description: "State-level COVID-19 data from USAFacts"
+    columns:
+      - name: date
+        data_tests:
+          - not_null
+      - name: state
+      - name: total_cases
+      - name: total_deaths
+
+  - name: mart_state_daily_metrics
+    description: "Daily new COVID-19 cases and deaths per state"
+
+  - name: mart_state_latest_metrics
+    description: "Latest COVID-19 metrics per state"
